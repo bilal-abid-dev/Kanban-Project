@@ -5,10 +5,10 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  // Uncomment and adjust if deploying to a subdirectory on GitHub Pages
-  // basePath: '/your-repo-name',
-  // assetPrefix: '/your-repo-name',
-  trailingSlash: true,
+  // GitHub Pages deployment
+  basePath: '/Kanban-Project',
+  assetPrefix: '/Kanban-Project',
+  trailingSlash: true
 }
 
 module.exports = nextConfig
